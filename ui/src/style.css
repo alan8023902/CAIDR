@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background-color: #f7f9fc;
+    color: #0b1220;
+  }
+  body {
+    margin: 0;
+    background-color: #f7f9fc;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/90 backdrop-blur border border-slate-100 shadow-sm rounded-2xl w-full max-w-none;
+  }
+  .glass-card :where(.t-card__body, .t-card__content) {
+    width: 100%;
+  }
+
+  .section-title {
+    @apply text-base font-semibold text-slate-800;
+  }
+  .muted {
+    @apply text-slate-500 text-sm;
+  }
+  .page-title {
+    @apply text-2xl font-semibold text-ink-900;
+  }
+  .page-subtitle {
+    @apply text-sm text-ink-600;
+  }
+  .card-title {
+    @apply text-base font-semibold text-ink-900;
+  }
+  .card-meta {
+    @apply text-xs text-ink-600;
+  }
+  .data-tile {
+    @apply rounded-xl bg-slate-50 px-4 py-3 border border-slate-100;
+  }
+  .data-tile-label {
+    @apply text-xs text-slate-500;
+  }
+  .data-tile-value {
+    @apply text-lg font-semibold text-ink-900;
+  }
+}
+

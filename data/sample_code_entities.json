@@ -1,0 +1,34 @@
+[
+  {
+    "id": "CODE-1",
+    "file_path": "app/services/auth_service.py",
+    "name": "login_user",
+    "type": "function",
+    "callers": ["CODE-2"],
+    "commit_id": "c1"
+  },
+  {
+    "id": "CODE-2",
+    "file_path": "app/api/routes/auth.py",
+    "name": "login_api",
+    "type": "function",
+    "callers": [],
+    "commit_id": "c2"
+  },
+  {
+    "id": "CODE-3",
+    "file_path": "app/services/payment_service.py",
+    "name": "request_gateway",
+    "type": "function",
+    "callers": [],
+    "commit_id": "c3"
+  },
+  {
+    "id": "CODE-4",
+    "file_path": "app/services/report_service.py",
+    "name": "export_excel",
+    "type": "function",
+    "callers": [],
+    "commit_id": "c4"
+  }
+]

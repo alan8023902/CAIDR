@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.cache/
+
+# Node/Vite
+node_modules/
+dist/
+ui/node_modules/
+ui/dist/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime data & exports
+/data/cache/
+/data/exports/
+/data/repos/
+/data/model.joblib
+
+# Generated figures
+/docs/figures/

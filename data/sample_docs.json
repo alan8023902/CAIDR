@@ -1,0 +1,20 @@
+[
+  {
+    "id": "DOC-1",
+    "title": "鉴权模块设计说明",
+    "content": "鉴权模块包含登录、权限校验与Token刷新",
+    "keywords": ["auth", "login", "token"]
+  },
+  {
+    "id": "DOC-2",
+    "title": "支付网关接入指南",
+    "content": "支付流程调用外部网关，需关注超时与重试",
+    "keywords": ["payment", "gateway", "timeout"]
+  },
+  {
+    "id": "DOC-3",
+    "title": "报表导出规范",
+    "content": "导出表格包含总价、数量与订单号",
+    "keywords": ["report", "export", "excel"]
+  }
+]
